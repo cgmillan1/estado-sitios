@@ -1,0 +1,12 @@
+[
+  {"id": "cplus-web", "nombre": "C Plus: página web", "url": "https://cgmillan1.github.io/cplus/", "tipo": "web"},
+  {"id": "cplus-app", "nombre": "C Plus: app del equipo", "url": "https://cgmillan1.github.io/cplus/admin.html", "tipo": "web"},
+  {"id": "cplus-db", "nombre": "C Plus: base de datos (Supabase)", "url": "https://dnzkjpehpgtwluadhdje.supabase.co/auth/v1/health", "tipo": "api"},
+  {"id": "sonec", "nombre": "Sonec: página y app", "url": "https://cgmillan1.github.io/sonec/", "tipo": "web"},
+  {"id": "sonec-db", "nombre": "Sonec: base de datos (Supabase)", "url": "https://zeavzcpsyvcoeghknomm.supabase.co/auth/v1/health", "tipo": "api"},
+  {"id": "caccer", "nombre": "Caccer Motorsports", "url": "https://cgmillan1.github.io/caccer-motorsports/", "tipo": "web"},
+  {"id": "petit", "nombre": "Petit Atelier Events", "url": "https://cgmillan1.github.io/petit-atelier-events/", "tipo": "web"},
+  {"id": "grants", "nombre": "Grant Finder", "url": "https://cgmillan1.github.io/Grants4you/", "tipo": "web"},
+  {"id": "obra", "nombre": "Obra Digital", "url": "https://cgmillan1.github.io/obradigital/", "tipo": "web"},
+  {"id": "oficina", "nombre": "Oficina virtual", "url": "https://cgmillan1.github.io/oficina-ia/", "tipo": "web"}
+]
