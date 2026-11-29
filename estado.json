@@ -1,0 +1,106 @@
+{
+  "escrito": "2026-11-29T09:30:42+00:00",
+  "resumen": "Todo funciona",
+  "sitios": {
+    "cplus-web": {
+      "nombre": "C Plus: página web",
+      "url": "https://cgmillan1.github.io/cplus/",
+      "estado": "arriba",
+      "fallas": 0,
+      "codigo": 200,
+      "ms": 143,
+      "desde": "2026-11-29T09:30:42+00:00",
+      "aviso": null
+    },
+    "cplus-app": {
+      "nombre": "C Plus: app del equipo",
+      "url": "https://cgmillan1.github.io/cplus/admin.html",
+      "estado": "arriba",
+      "fallas": 0,
+      "codigo": 200,
+      "ms": 115,
+      "desde": "2026-11-29T09:30:42+00:00",
+      "aviso": null
+    },
+    "cplus-db": {
+      "nombre": "C Plus: base de datos (Supabase)",
+      "url": "https://dnzkjpehpgtwluadhdje.supabase.co/auth/v1/health",
+      "estado": "arriba",
+      "fallas": 0,
+      "codigo": 401,
+      "ms": 128,
+      "desde": "2026-11-29T09:30:42+00:00",
+      "aviso": null
+    },
+    "sonec": {
+      "nombre": "Sonec: página y app",
+      "url": "https://cgmillan1.github.io/sonec/",
+      "estado": "arriba",
+      "fallas": 0,
+      "codigo": 200,
+      "ms": 104,
+      "desde": "2026-11-29T09:30:42+00:00",
+      "aviso": null
+    },
+    "sonec-db": {
+      "nombre": "Sonec: base de datos (Supabase)",
+      "url": "https://zeavzcpsyvcoeghknomm.supabase.co/auth/v1/health",
+      "estado": "arriba",
+      "fallas": 0,
+      "codigo": 401,
+      "ms": 220,
+      "desde": "2026-11-29T09:30:42+00:00",
+      "aviso": null
+    },
+    "caccer": {
+      "nombre": "Caccer Motorsports",
+      "url": "https://cgmillan1.github.io/caccer-motorsports/",
+      "estado": "arriba",
+      "fallas": 0,
+      "codigo": 200,
+      "ms": 119,
+      "desde": "2026-11-29T09:30:42+00:00",
+      "aviso": null
+    },
+    "petit": {
+      "nombre": "Petit Atelier Events",
+      "url": "https://cgmillan1.github.io/petit-atelier-events/",
+      "estado": "arriba",
+      "fallas": 0,
+      "codigo": 200,
+      "ms": 108,
+      "desde": "2026-11-29T09:30:42+00:00",
+      "aviso": null
+    },
+    "grants": {
+      "nombre": "Grant Finder",
+      "url": "https://cgmillan1.github.io/Grants4you/",
+      "estado": "arriba",
+      "fallas": 0,
+      "codigo": 200,
+      "ms": 265,
+      "desde": "2026-11-29T09:30:42+00:00",
+      "aviso": null
+    },
+    "obra": {
+      "nombre": "Obra Digital",
+      "url": "https://cgmillan1.github.io/obradigital/",
+      "estado": "arriba",
+      "fallas": 0,
+      "codigo": 200,
+      "ms": 124,
+      "desde": "2026-11-29T09:30:42+00:00",
+      "aviso": null
+    },
+    "oficina": {
+      "nombre": "Oficina virtual",
+      "url": "https://cgmillan1.github.io/oficina-ia/",
+      "estado": "arriba",
+      "fallas": 0,
+      "codigo": 200,
+      "ms": 134,
+      "desde": "2026-11-29T09:30:42+00:00",
+      "aviso": null
+    }
+  }
+}
