@@ -1,5 +1,5 @@
 {
-  "escrito": "2026-11-29T09:30:42+00:00",
+  "escrito": "2026-12-29T11:45:03+00:00",
   "resumen": "Todo funciona",
   "sitios": {
     "cplus-web": {
@@ -8,7 +8,7 @@
       "estado": "arriba",
       "fallas": 0,
       "codigo": 200,
-      "ms": 143,
+      "ms": 182,
       "desde": "2026-11-29T09:30:42+00:00",
       "aviso": null
     },
@@ -18,7 +18,7 @@
       "estado": "arriba",
       "fallas": 0,
       "codigo": 200,
-      "ms": 115,
+      "ms": 124,
       "desde": "2026-11-29T09:30:42+00:00",
       "aviso": null
     },
@@ -28,7 +28,7 @@
       "estado": "arriba",
       "fallas": 0,
       "codigo": 401,
-      "ms": 128,
+      "ms": 186,
       "desde": "2026-11-29T09:30:42+00:00",
       "aviso": null
     },
@@ -38,7 +38,7 @@
       "estado": "arriba",
       "fallas": 0,
       "codigo": 200,
-      "ms": 104,
+      "ms": 122,
       "desde": "2026-11-29T09:30:42+00:00",
       "aviso": null
     },
@@ -48,7 +48,7 @@
       "estado": "arriba",
       "fallas": 0,
       "codigo": 401,
-      "ms": 220,
+      "ms": 216,
       "desde": "2026-11-29T09:30:42+00:00",
       "aviso": null
     },
@@ -58,7 +58,7 @@
       "estado": "arriba",
       "fallas": 0,
       "codigo": 200,
-      "ms": 119,
+      "ms": 253,
       "desde": "2026-11-29T09:30:42+00:00",
       "aviso": null
     },
@@ -68,7 +68,7 @@
       "estado": "arriba",
       "fallas": 0,
       "codigo": 200,
-      "ms": 108,
+      "ms": 205,
       "desde": "2026-11-29T09:30:42+00:00",
       "aviso": null
     },
@@ -78,7 +78,7 @@
       "estado": "arriba",
       "fallas": 0,
       "codigo": 200,
-      "ms": 265,
+      "ms": 125,
       "desde": "2026-11-29T09:30:42+00:00",
       "aviso": null
     },
@@ -88,7 +88,7 @@
       "estado": "arriba",
       "fallas": 0,
       "codigo": 200,
-      "ms": 124,
+      "ms": 278,
       "desde": "2026-11-29T09:30:42+00:00",
       "aviso": null
     },
@@ -98,7 +98,7 @@
       "estado": "arriba",
       "fallas": 0,
       "codigo": 200,
-      "ms": 134,
+      "ms": 151,
       "desde": "2026-11-29T09:30:42+00:00",
       "aviso": null
     }
