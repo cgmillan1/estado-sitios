@@ -1,5 +1,5 @@
 {
-  "escrito": "2026-12-29T11:45:03+00:00",
+  "escrito": "2027-01-02T19:38:09+00:00",
   "resumen": "Todo funciona",
   "sitios": {
     "cplus-web": {
@@ -8,7 +8,7 @@
       "estado": "arriba",
       "fallas": 0,
       "codigo": 200,
-      "ms": 182,
+      "ms": 109,
       "desde": "2026-11-29T09:30:42+00:00",
       "aviso": null
     },
@@ -18,7 +18,7 @@
       "estado": "arriba",
       "fallas": 0,
       "codigo": 200,
-      "ms": 124,
+      "ms": 85,
       "desde": "2026-11-29T09:30:42+00:00",
       "aviso": null
     },
@@ -26,9 +26,9 @@
       "nombre": "C Plus: base de datos (Supabase)",
       "url": "https://dnzkjpehpgtwluadhdje.supabase.co/auth/v1/health",
       "estado": "arriba",
-      "fallas": 0,
-      "codigo": 401,
-      "ms": 186,
+      "fallas": 1,
+      "codigo": 0,
+      "ms": 33,
       "desde": "2026-11-29T09:30:42+00:00",
       "aviso": null
     },
@@ -38,7 +38,7 @@
       "estado": "arriba",
       "fallas": 0,
       "codigo": 200,
-      "ms": 122,
+      "ms": 104,
       "desde": "2026-11-29T09:30:42+00:00",
       "aviso": null
     },
@@ -48,7 +48,7 @@
       "estado": "arriba",
       "fallas": 0,
       "codigo": 401,
-      "ms": 216,
+      "ms": 175,
       "desde": "2026-11-29T09:30:42+00:00",
       "aviso": null
     },
@@ -58,7 +58,7 @@
       "estado": "arriba",
       "fallas": 0,
       "codigo": 200,
-      "ms": 253,
+      "ms": 244,
       "desde": "2026-11-29T09:30:42+00:00",
       "aviso": null
     },
@@ -68,7 +68,7 @@
       "estado": "arriba",
       "fallas": 0,
       "codigo": 200,
-      "ms": 205,
+      "ms": 120,
       "desde": "2026-11-29T09:30:42+00:00",
       "aviso": null
     },
@@ -78,7 +78,7 @@
       "estado": "arriba",
       "fallas": 0,
       "codigo": 200,
-      "ms": 125,
+      "ms": 100,
       "desde": "2026-11-29T09:30:42+00:00",
       "aviso": null
     },
@@ -88,7 +88,7 @@
       "estado": "arriba",
       "fallas": 0,
       "codigo": 200,
-      "ms": 278,
+      "ms": 216,
       "desde": "2026-11-29T09:30:42+00:00",
       "aviso": null
     },
@@ -98,7 +98,7 @@
       "estado": "arriba",
       "fallas": 0,
       "codigo": 200,
-      "ms": 151,
+      "ms": 120,
       "desde": "2026-11-29T09:30:42+00:00",
       "aviso": null
     }
